@@ -1688,7 +1688,7 @@
     "company": "Northrop Grumman",
     "location": "Dayton, OH",
     "link": "https://www.linkedin.com/jobs/view/devops-engineer-principal-devops-engineer-aht-at-northrop-grumman-4498114193",
-    "date_posted": "5 days ago",
+    "date_posted": "6 days ago",
     "skills": [],
     "description": "DevOps Engineer/Principal DevOps Engineer (AHT) opportunity at Northrop Grumman (Dayton, OH)."
   },
@@ -2639,7 +2639,7 @@
     "company": "iCapital",
     "location": "Stamford, CT",
     "link": "https://www.linkedin.com/jobs/view/python-engineer-and-developer-associate-at-icapital-4457571716",
-    "date_posted": "5 hours ago",
+    "date_posted": "22 hours ago",
     "skills": [
       "Python"
     ],
@@ -3993,7 +3993,7 @@
     "company": "Venmo",
     "location": "New York, NY",
     "link": "https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497724138",
-    "date_posted": "3 days ago",
+    "date_posted": "4 days ago",
     "skills": [
       "Python"
     ],
@@ -4029,7 +4029,7 @@
     "company": "Northrop Grumman",
     "location": "Morrisville, NC",
     "link": "https://www.linkedin.com/jobs/view/devops-engineer-or-principal-devops-engineer-morrisville-ts-ci-at-northrop-grumman-4498821957",
-    "date_posted": "3 days ago",
+    "date_posted": "4 days ago",
     "skills": [],
     "description": "DevOps Engineer or Principal DevOps Engineer - Morrisville (TS/CI) opportunity at Northrop Grumman (Morrisville, NC)."
   },
@@ -4049,7 +4049,7 @@
     "company": "Venmo",
     "location": "San Jose, CA",
     "link": "https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4499443926",
-    "date_posted": "18 hours ago",
+    "date_posted": "1 day ago",
     "skills": [
       "Python"
     ],
@@ -4064,5 +4064,27 @@
     "date_posted": "1 month ago",
     "skills": [],
     "description": "Backend Software Engineer opportunity at Self Financial, Inc. (Austin, TX)."
+  },
+  {
+    "id": "015ebaed5c",
+    "title": "Sr. Python Developer  TS/SCI Clearance REQUIRED",
+    "company": "CGI",
+    "location": "Arlington, VA",
+    "link": "https://www.linkedin.com/jobs/view/sr-python-developer-ts-sci-clearance-required-at-cgi-4489901476",
+    "date_posted": "4 weeks ago",
+    "skills": [
+      "Python"
+    ],
+    "description": "Sr. Python Developer  TS/SCI Clearance REQUIRED opportunity at CGI (Arlington, VA)."
+  },
+  {
+    "id": "b07f848399",
+    "title": "Desenvolvedor Frontend - Trabalho Remoto | REF#311969",
+    "company": "BairesDev",
+    "location": "Greater Natal",
+    "link": "https://br.linkedin.com/jobs/view/desenvolvedor-frontend-trabalho-remoto-ref%23311969-at-bairesdev-4500095128",
+    "date_posted": "11 hours ago",
+    "skills": [],
+    "description": "Desenvolvedor Frontend - Trabalho Remoto | REF#311969 opportunity at BairesDev (Greater Natal)."
   }
 ]
