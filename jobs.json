@@ -1414,7 +1414,7 @@
     "company": "Amazon Web Services (AWS)",
     "location": "Seattle, WA",
     "link": "https://www.linkedin.com/jobs/view/software-development-engineer-aws-iam-distributed-database-system-at-amazon-web-services-aws-4455904267",
-    "date_posted": "4 days ago",
+    "date_posted": "5 days ago",
     "skills": [
       "AWS"
     ],
@@ -2639,7 +2639,7 @@
     "company": "iCapital",
     "location": "Stamford, CT",
     "link": "https://www.linkedin.com/jobs/view/python-engineer-and-developer-associate-at-icapital-4457571716",
-    "date_posted": "6 days ago",
+    "date_posted": "1 week ago",
     "skills": [
       "Python"
     ],
@@ -2892,8 +2892,8 @@
     "title": "Senior Data Scientist \u2013 AdTech & Healthcare (f/m/x)",
     "company": "Sii Poland",
     "location": "Gda\u0144sk, Pomorskie, Poland",
-    "link": "https://pl.linkedin.com/jobs/view/senior-data-scientist-%E2%80%93-adtech-healthcare-f-m-x-at-sii-poland-4496119681",
-    "date_posted": "14 hours ago",
+    "link": "https://pl.linkedin.com/jobs/view/senior-data-scientist-%E2%80%93-adtech-healthcare-f-m-x-at-sii-poland-4497951514",
+    "date_posted": "6 days ago",
     "skills": [],
     "description": "Senior Data Scientist \u2013 AdTech & Healthcare (f/m/x) opportunity at Sii Poland (Gda\u0144sk, Pomorskie, Poland)."
   },
@@ -3200,7 +3200,7 @@
     "company": "Affirm",
     "location": "Salt Lake City, UT",
     "link": "https://www.linkedin.com/jobs/view/software-engineer-ii-fullstack-ads-platform-at-affirm-4476882191",
-    "date_posted": "1 day ago",
+    "date_posted": "2 days ago",
     "skills": [],
     "description": "Software Engineer II, Fullstack (Ads Platform) opportunity at Affirm (Salt Lake City, UT)."
   },
@@ -3220,7 +3220,7 @@
     "company": "Affirm",
     "location": "Boise, ID",
     "link": "https://www.linkedin.com/jobs/view/software-engineer-ii-fullstack-ads-platform-at-affirm-4476881201",
-    "date_posted": "1 day ago",
+    "date_posted": "2 days ago",
     "skills": [],
     "description": "Software Engineer II, Fullstack (Ads Platform) opportunity at Affirm (Boise, ID)."
   },
@@ -3410,7 +3410,7 @@
     "company": "RTX",
     "location": "Singapore, Singapore",
     "link": "https://sg.linkedin.com/jobs/view/senior-backend-engineer-at-rtx-4495694676",
-    "date_posted": "1 week ago",
+    "date_posted": "2 weeks ago",
     "skills": [],
     "description": "Senior Backend Engineer opportunity at RTX (Singapore, Singapore)."
   },
@@ -3583,7 +3583,7 @@
     "company": "Hopper",
     "location": "Montreal, Quebec, Canada",
     "link": "https://ca.linkedin.com/jobs/view/scientifique-de-donn%C3%A9es-principal-e-senior-data-scientist-travel-tech-at-hopper-4486549251",
-    "date_posted": "6 days ago",
+    "date_posted": "2 weeks ago",
     "skills": [],
     "description": "Scientifique de donn\u00e9es principal(e)// Senior Data Scientist- Travel Tech opportunity at Hopper (Montreal, Quebec, Canada)."
   },
@@ -3741,7 +3741,7 @@
     "company": "Raytheon",
     "location": "Aurora, CO",
     "link": "https://www.linkedin.com/jobs/view/senior-python-software-developer-onsite-at-raytheon-4492061521",
-    "date_posted": "3 days ago",
+    "date_posted": "4 days ago",
     "skills": [
       "Python"
     ],
@@ -3799,7 +3799,7 @@
     "company": "Raytheon",
     "location": "Aurora, CO",
     "link": "https://www.linkedin.com/jobs/view/software-engineer-ii-python-cloud-services-onsite-at-raytheon-4492789178",
-    "date_posted": "2 days ago",
+    "date_posted": "3 days ago",
     "skills": [
       "Python"
     ],
@@ -4049,7 +4049,7 @@
     "company": "Venmo",
     "location": "San Jose, CA",
     "link": "https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4499443926",
-    "date_posted": "6 days ago",
+    "date_posted": "1 week ago",
     "skills": [
       "Python"
     ],
@@ -4093,7 +4093,7 @@
     "company": "Booz Allen Hamilton",
     "location": "Arlington, VA",
     "link": "https://www.linkedin.com/jobs/view/data-scientist-at-booz-allen-hamilton-4500069936",
-    "date_posted": "4 days ago",
+    "date_posted": "6 days ago",
     "skills": [],
     "description": "Data Scientist opportunity at Booz Allen Hamilton (Arlington, VA)."
   },
@@ -4128,5 +4128,15 @@
     "date_posted": "1 week ago",
     "skills": [],
     "description": "Staff Engineer DevOps - Morrisville (TS/CI) opportunity at Northrop Grumman (Morrisville, NC)."
+  },
+  {
+    "id": "40aa2b164a",
+    "title": "Software Engineer II, Payments Technology",
+    "company": "JPMorganChase",
+    "location": "Singapore, Singapore",
+    "link": "https://sg.linkedin.com/jobs/view/software-engineer-ii-payments-technology-at-jpmorganchase-4471671982",
+    "date_posted": "2 weeks ago",
+    "skills": [],
+    "description": "Software Engineer II, Payments Technology opportunity at JPMorganChase (Singapore, Singapore)."
   }
 ]
