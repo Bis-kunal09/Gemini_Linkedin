@@ -1782,7 +1782,7 @@
     "company": "Booz Allen Hamilton",
     "location": "McLean, VA",
     "link": "https://www.linkedin.com/jobs/view/devops-engineer-at-booz-allen-hamilton-4487783430",
-    "date_posted": "1 week ago",
+    "date_posted": "2 weeks ago",
     "skills": [],
     "description": "DevOps Engineer opportunity at Booz Allen Hamilton (McLean, VA)."
   },
@@ -3877,7 +3877,7 @@
     "company": "SimCorp",
     "location": "Copenhagen, Capital Region of Denmark, Denmark",
     "link": "https://dk.linkedin.com/jobs/view/software-engineer-senior-software-engineer-%E2%80%93-portfolio-analysis-at-simcorp-4494662613",
-    "date_posted": "2 hours ago",
+    "date_posted": "11 hours ago",
     "skills": [],
     "description": "Software Engineer / Senior Software Engineer \u2013 Portfolio Analysis opportunity at SimCorp (Copenhagen, Capital Region of Denmark, Denmark)."
   },
@@ -3983,7 +3983,7 @@
     "company": "Wolt",
     "location": "Helsinki, Uusimaa, Finland",
     "link": "https://fi.linkedin.com/jobs/view/software-engineer-iii-backend-wolt%2B-at-wolt-4497305905",
-    "date_posted": "1 week ago",
+    "date_posted": "2 weeks ago",
     "skills": [],
     "description": "Software Engineer III (Backend) - Wolt+ opportunity at Wolt (Helsinki, Uusimaa, Finland)."
   },
@@ -4148,5 +4148,27 @@
     "date_posted": "4 hours ago",
     "skills": [],
     "description": "Frontend Developer opportunity at Digitem (Gurugram, Haryana, India)."
+  },
+  {
+    "id": "cb3381fb7c",
+    "title": "AWS DevOps Cloud Engineer",
+    "company": "Deloitte",
+    "location": "Gilbert, AZ",
+    "link": "https://www.linkedin.com/jobs/view/aws-devops-cloud-engineer-at-deloitte-4502272912",
+    "date_posted": "2 days ago",
+    "skills": [
+      "AWS"
+    ],
+    "description": "AWS DevOps Cloud Engineer opportunity at Deloitte (Gilbert, AZ)."
+  },
+  {
+    "id": "77a07d1963",
+    "title": "DevOps Platform Engineer",
+    "company": "Booz Allen Hamilton",
+    "location": "Patrick AFB, FL",
+    "link": "https://www.linkedin.com/jobs/view/devops-platform-engineer-at-booz-allen-hamilton-4490535192",
+    "date_posted": "1 week ago",
+    "skills": [],
+    "description": "DevOps Platform Engineer opportunity at Booz Allen Hamilton (Patrick AFB, FL)."
   }
 ]
