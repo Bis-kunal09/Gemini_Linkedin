@@ -1233,7 +1233,7 @@
     "company": "Traveloka",
     "location": "Shanghai, Shanghai, China",
     "link": "https://cn.linkedin.com/jobs/view/%E4%B8%8A%E6%B5%B7-%E8%B5%84%E6%B7%B1%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88-web-engineer-at-traveloka-4492921040",
-    "date_posted": "4 days ago",
+    "date_posted": "5 days ago",
     "skills": [],
     "description": "\u4e0a\u6d77-\u8d44\u6df1\u524d\u7aef\u5f00\u53d1\u5de5\u7a0b\u5e08/Web Engineer opportunity at Traveloka (Shanghai, Shanghai, China)."
   },
@@ -1761,8 +1761,8 @@
     "title": "DevOps Engineer",
     "company": "Booz Allen Hamilton",
     "location": "Patrick AFB, FL",
-    "link": "https://www.linkedin.com/jobs/view/devops-engineer-at-booz-allen-hamilton-4432430699",
-    "date_posted": "3 days ago",
+    "link": "https://www.linkedin.com/jobs/view/devops-engineer-at-booz-allen-hamilton-4503282443",
+    "date_posted": "14 hours ago",
     "skills": [],
     "description": "DevOps Engineer opportunity at Booz Allen Hamilton (Patrick AFB, FL)."
   },
@@ -2893,7 +2893,7 @@
     "company": "Sii Poland",
     "location": "Gda\u0144sk, Pomorskie, Poland",
     "link": "https://pl.linkedin.com/jobs/view/senior-data-scientist-%E2%80%93-adtech-healthcare-f-m-x-at-sii-poland-4497951514",
-    "date_posted": "6 days ago",
+    "date_posted": "1 week ago",
     "skills": [],
     "description": "Senior Data Scientist \u2013 AdTech & Healthcare (f/m/x) opportunity at Sii Poland (Gda\u0144sk, Pomorskie, Poland)."
   },
@@ -3200,7 +3200,7 @@
     "company": "Affirm",
     "location": "Salt Lake City, UT",
     "link": "https://www.linkedin.com/jobs/view/software-engineer-ii-fullstack-ads-platform-at-affirm-4476882191",
-    "date_posted": "3 days ago",
+    "date_posted": "4 days ago",
     "skills": [],
     "description": "Software Engineer II, Fullstack (Ads Platform) opportunity at Affirm (Salt Lake City, UT)."
   },
@@ -3220,7 +3220,7 @@
     "company": "Affirm",
     "location": "Boise, ID",
     "link": "https://www.linkedin.com/jobs/view/software-engineer-ii-fullstack-ads-platform-at-affirm-4476881201",
-    "date_posted": "2 days ago",
+    "date_posted": "4 days ago",
     "skills": [],
     "description": "Software Engineer II, Fullstack (Ads Platform) opportunity at Affirm (Boise, ID)."
   },
@@ -3583,7 +3583,7 @@
     "company": "Hopper",
     "location": "Montreal, Quebec, Canada",
     "link": "https://ca.linkedin.com/jobs/view/scientifique-de-donn%C3%A9es-principal-e-senior-data-scientist-travel-tech-at-hopper-4486549251",
-    "date_posted": "2 weeks ago",
+    "date_posted": "2 hours ago",
     "skills": [],
     "description": "Scientifique de donn\u00e9es principal(e)// Senior Data Scientist- Travel Tech opportunity at Hopper (Montreal, Quebec, Canada)."
   },
@@ -3811,7 +3811,7 @@
     "company": "Deloitte",
     "location": "Lake Mary, FL",
     "link": "https://www.linkedin.com/jobs/view/senior-aws-infrastructure-devops-engineer-at-deloitte-4493988774",
-    "date_posted": "1 day ago",
+    "date_posted": "2 days ago",
     "skills": [
       "AWS"
     ],
@@ -3823,7 +3823,7 @@
     "company": "Deloitte",
     "location": "Gilbert, AZ",
     "link": "https://www.linkedin.com/jobs/view/senior-aws-infrastructure-devops-engineer-at-deloitte-4493994564",
-    "date_posted": "1 day ago",
+    "date_posted": "2 days ago",
     "skills": [
       "AWS"
     ],
@@ -3867,7 +3867,7 @@
     "company": "PayPal",
     "location": "Singapore, Singapore",
     "link": "https://sg.linkedin.com/jobs/view/sr-staff-data-scientist-at-paypal-4494620312",
-    "date_posted": "3 weeks ago",
+    "date_posted": "2 hours ago",
     "skills": [],
     "description": "Sr Staff Data Scientist opportunity at PayPal (Singapore, Singapore)."
   },
@@ -3877,7 +3877,7 @@
     "company": "SimCorp",
     "location": "Copenhagen, Capital Region of Denmark, Denmark",
     "link": "https://dk.linkedin.com/jobs/view/software-engineer-senior-software-engineer-%E2%80%93-portfolio-analysis-at-simcorp-4494662613",
-    "date_posted": "3 weeks ago",
+    "date_posted": "2 hours ago",
     "skills": [],
     "description": "Software Engineer / Senior Software Engineer \u2013 Portfolio Analysis opportunity at SimCorp (Copenhagen, Capital Region of Denmark, Denmark)."
   },
@@ -4138,5 +4138,15 @@
     "date_posted": "2 weeks ago",
     "skills": [],
     "description": "Software Engineer II, Payments Technology opportunity at JPMorganChase (Singapore, Singapore)."
+  },
+  {
+    "id": "05a93ed674",
+    "title": "Frontend Developer",
+    "company": "Digitem",
+    "location": "Gurugram, Haryana, India",
+    "link": "https://in.linkedin.com/jobs/view/frontend-developer-at-digitem-4502343275",
+    "date_posted": "4 hours ago",
+    "skills": [],
+    "description": "Frontend Developer opportunity at Digitem (Gurugram, Haryana, India)."
   }
 ]
