@@ -1211,7 +1211,7 @@
     "company": "Groupe SII",
     "location": "Valbonne, Provence-Alpes-C\u00f4te d'Azur, France",
     "link": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-front-end-reactjs-f-h-at-groupe-sii-4417493332",
-    "date_posted": "3 hours ago",
+    "date_posted": "11 hours ago",
     "skills": [],
     "description": "D\u00e9veloppeur Front-End - ReactJS (F/H) opportunity at Groupe SII (Valbonne, Provence-Alpes-C\u00f4te d'Azur, France)."
   },
@@ -1291,7 +1291,7 @@
     "company": "Blockchain.com",
     "location": "Paris, \u00cele-de-France, France",
     "link": "https://fr.linkedin.com/jobs/view/front-end-engineer-react-at-blockchain-com-4344545229",
-    "date_posted": "8 hours ago",
+    "date_posted": "15 hours ago",
     "skills": [
       "React"
     ],
@@ -3823,7 +3823,7 @@
     "company": "Deloitte",
     "location": "Gilbert, AZ",
     "link": "https://www.linkedin.com/jobs/view/senior-aws-infrastructure-devops-engineer-at-deloitte-4493994564",
-    "date_posted": "4 days ago",
+    "date_posted": "5 days ago",
     "skills": [
       "AWS"
     ],
@@ -4135,7 +4135,7 @@
     "company": "JPMorganChase",
     "location": "Singapore, Singapore",
     "link": "https://sg.linkedin.com/jobs/view/software-engineer-ii-payments-technology-at-jpmorganchase-4471671982",
-    "date_posted": "11 hours ago",
+    "date_posted": "19 hours ago",
     "skills": [],
     "description": "Software Engineer II, Payments Technology opportunity at JPMorganChase (Singapore, Singapore)."
   },
@@ -4182,5 +4182,15 @@
       "Python"
     ],
     "description": "Principal Python Software Developer (Onsite) opportunity at Raytheon (Aurora, CO)."
+  },
+  {
+    "id": "4c3e95b0b5",
+    "title": "Software Engineer, Backend - \ucee4\ubba4\ub2c8\ud2f0",
+    "company": "Karrot",
+    "location": "Seoul, South Korea",
+    "link": "https://kr.linkedin.com/jobs/view/software-engineer-backend-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-at-karrot-4502838631",
+    "date_posted": "3 hours ago",
+    "skills": [],
+    "description": "Software Engineer, Backend - \ucee4\ubba4\ub2c8\ud2f0 opportunity at Karrot (Seoul, South Korea)."
   }
 ]
