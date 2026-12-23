@@ -1211,7 +1211,7 @@
     "company": "Groupe SII",
     "location": "Valbonne, Provence-Alpes-C\u00f4te d'Azur, France",
     "link": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-front-end-reactjs-f-h-at-groupe-sii-4417493332",
-    "date_posted": "2 days ago",
+    "date_posted": "3 days ago",
     "skills": [],
     "description": "D\u00e9veloppeur Front-End - ReactJS (F/H) opportunity at Groupe SII (Valbonne, Provence-Alpes-C\u00f4te d'Azur, France)."
   },
@@ -2585,7 +2585,7 @@
     "company": "Circle",
     "location": "Salt Lake City Metropolitan Area",
     "link": "https://www.linkedin.com/jobs/view/senior-software-engineer-frontend-at-circle-4459277902",
-    "date_posted": "5 days ago",
+    "date_posted": "6 days ago",
     "skills": [],
     "description": "Senior Software Engineer, Frontend opportunity at Circle (Salt Lake City Metropolitan Area)."
   },
@@ -3210,7 +3210,7 @@
     "company": "Bobyard",
     "location": "San Francisco, CA",
     "link": "https://www.linkedin.com/jobs/view/frontend-engineer-at-bobyard-4452691522",
-    "date_posted": "3 months ago",
+    "date_posted": "4 months ago",
     "skills": [],
     "description": "Frontend Engineer opportunity at Bobyard (San Francisco, CA)."
   },
@@ -3474,7 +3474,7 @@
     "company": "Groupe SII",
     "location": "Bordeaux, Nouvelle-Aquitaine, France",
     "link": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-front-end-h-f-at-groupe-sii-4417700123",
-    "date_posted": "6 months ago",
+    "date_posted": "7 months ago",
     "skills": [],
     "description": "D\u00e9veloppeur Front-End (H/F) opportunity at Groupe SII (Bordeaux, Nouvelle-Aquitaine, France)."
   },
@@ -3921,7 +3921,7 @@
     "company": "Shield",
     "location": "San Diego, CA",
     "link": "https://www.linkedin.com/jobs/view/staff-devops-engineer-at-shield-4496784566",
-    "date_posted": "2 hours ago",
+    "date_posted": "12 hours ago",
     "skills": [],
     "description": "Staff DevOps Engineer opportunity at Shield (San Diego, CA)."
   },
@@ -4204,5 +4204,15 @@
       "Python"
     ],
     "description": "Senior Software Engineer, Python Backend opportunity at Venmo (San Jose, CA)."
+  },
+  {
+    "id": "f4b0f4244e",
+    "title": "DevOps Engineer - Pipeline Automation",
+    "company": "Trax",
+    "location": "Coral Gables, FL",
+    "link": "https://www.linkedin.com/jobs/view/devops-engineer-pipeline-automation-at-trax-4505964880",
+    "date_posted": "5 hours ago",
+    "skills": [],
+    "description": "DevOps Engineer - Pipeline Automation opportunity at Trax (Coral Gables, FL)."
   }
 ]
