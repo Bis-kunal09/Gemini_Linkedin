@@ -4189,8 +4189,20 @@
     "company": "Karrot",
     "location": "Seoul, South Korea",
     "link": "https://kr.linkedin.com/jobs/view/software-engineer-backend-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-at-karrot-4502838631",
-    "date_posted": "1 day ago",
+    "date_posted": "2 days ago",
     "skills": [],
     "description": "Software Engineer, Backend - \ucee4\ubba4\ub2c8\ud2f0 opportunity at Karrot (Seoul, South Korea)."
+  },
+  {
+    "id": "846e6b2b00",
+    "title": "Senior Software Engineer, Python Backend",
+    "company": "Venmo",
+    "location": "San Jose, CA",
+    "link": "https://www.linkedin.com/jobs/view/senior-software-engineer-python-backend-at-venmo-4503936410",
+    "date_posted": "5 days ago",
+    "skills": [
+      "Python"
+    ],
+    "description": "Senior Software Engineer, Python Backend opportunity at Venmo (San Jose, CA)."
   }
 ]
