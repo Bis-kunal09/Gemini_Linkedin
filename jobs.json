@@ -1291,7 +1291,7 @@
     "company": "Blockchain.com",
     "location": "Paris, \u00cele-de-France, France",
     "link": "https://fr.linkedin.com/jobs/view/front-end-engineer-react-at-blockchain-com-4344545229",
-    "date_posted": "3 days ago",
+    "date_posted": "4 days ago",
     "skills": [
       "React"
     ],
@@ -1742,7 +1742,7 @@
     "company": "Blue Origin",
     "location": "Greater Seattle Area",
     "link": "https://www.linkedin.com/jobs/view/senior-devops-engineer-lunar-permanence-at-blue-origin-4494590578",
-    "date_posted": "1 day ago",
+    "date_posted": "2 days ago",
     "skills": [],
     "description": "Senior DevOps Engineer - Lunar Permanence opportunity at Blue Origin (Greater Seattle Area)."
   },
@@ -1772,7 +1772,7 @@
     "company": "Blue Origin",
     "location": "Denver, CO",
     "link": "https://www.linkedin.com/jobs/view/senior-devops-engineer-lunar-permanence-at-blue-origin-4494804089",
-    "date_posted": "1 day ago",
+    "date_posted": "2 days ago",
     "skills": [],
     "description": "Senior DevOps Engineer - Lunar Permanence opportunity at Blue Origin (Denver, CO)."
   },
@@ -1782,7 +1782,7 @@
     "company": "Booz Allen Hamilton",
     "location": "McLean, VA",
     "link": "https://www.linkedin.com/jobs/view/devops-engineer-at-booz-allen-hamilton-4487783430",
-    "date_posted": "5 days ago",
+    "date_posted": "6 days ago",
     "skills": [],
     "description": "DevOps Engineer opportunity at Booz Allen Hamilton (McLean, VA)."
   },
@@ -2585,7 +2585,7 @@
     "company": "Circle",
     "location": "Salt Lake City Metropolitan Area",
     "link": "https://www.linkedin.com/jobs/view/senior-software-engineer-frontend-at-circle-4459277902",
-    "date_posted": "6 days ago",
+    "date_posted": "1 week ago",
     "skills": [],
     "description": "Senior Software Engineer, Frontend opportunity at Circle (Salt Lake City Metropolitan Area)."
   },
@@ -3310,7 +3310,7 @@
     "company": "MANTECH",
     "location": "Miami, FL",
     "link": "https://www.linkedin.com/jobs/view/devops-engineer-at-mantech-4477338152",
-    "date_posted": "4 days ago",
+    "date_posted": "5 days ago",
     "skills": [],
     "description": "DevOps Engineer opportunity at MANTECH (Miami, FL)."
   },
@@ -3583,7 +3583,7 @@
     "company": "Hopper",
     "location": "Montreal, Quebec, Canada",
     "link": "https://ca.linkedin.com/jobs/view/scientifique-de-donn%C3%A9es-principal-e-senior-data-scientist-travel-tech-at-hopper-4486549251",
-    "date_posted": "6 days ago",
+    "date_posted": "1 week ago",
     "skills": [],
     "description": "Scientifique de donn\u00e9es principal(e)// Senior Data Scientist- Travel Tech opportunity at Hopper (Montreal, Quebec, Canada)."
   },
@@ -3921,7 +3921,7 @@
     "company": "Shield",
     "location": "San Diego, CA",
     "link": "https://www.linkedin.com/jobs/view/staff-devops-engineer-at-shield-4496784566",
-    "date_posted": "12 hours ago",
+    "date_posted": "1 day ago",
     "skills": [],
     "description": "Staff DevOps Engineer opportunity at Shield (San Diego, CA)."
   },
@@ -3951,7 +3951,7 @@
     "company": "Booz Allen Hamilton",
     "location": "Camp Pendleton North, CA",
     "link": "https://www.linkedin.com/jobs/view/data-scientist-senior-at-booz-allen-hamilton-4488641159",
-    "date_posted": "3 weeks ago",
+    "date_posted": "4 hours ago",
     "skills": [],
     "description": "Data Scientist, Senior opportunity at Booz Allen Hamilton (Camp Pendleton North, CA)."
   },
@@ -4211,8 +4211,18 @@
     "company": "Trax",
     "location": "Coral Gables, FL",
     "link": "https://www.linkedin.com/jobs/view/devops-engineer-pipeline-automation-at-trax-4505964880",
-    "date_posted": "5 hours ago",
+    "date_posted": "20 hours ago",
     "skills": [],
     "description": "DevOps Engineer - Pipeline Automation opportunity at Trax (Coral Gables, FL)."
+  },
+  {
+    "id": "2d5fd6721f",
+    "title": "Data Scientist (Full Remote)",
+    "company": "Adentis Portugal",
+    "location": "Lisbon, Portugal",
+    "link": "https://pt.linkedin.com/jobs/view/data-scientist-full-remote-at-adentis-portugal-4505204048",
+    "date_posted": "1 hour ago",
+    "skills": [],
+    "description": "Data Scientist (Full Remote) opportunity at Adentis Portugal (Lisbon, Portugal)."
   }
 ]
